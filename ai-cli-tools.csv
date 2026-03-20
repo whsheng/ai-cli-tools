@@ -1,0 +1,40 @@
+# AI CLI 工具列表配置文件
+# 格式: category,name,cmd,ver_arg,company
+# ver_arg: --version 或 COPILOT（GitHub Copilot 特殊处理）
+#
+# category 分类:
+#   intl    = 国际主流
+#   cn      = 国内工具
+#   general = 通用/开源
+
+# ── 国际主流 ────────────────────────────────────────────────────────────────
+intl,Claude Code,claude,--version,Anthropic
+intl,Gemini CLI,gemini,--version,Google
+intl,OpenAI Codex CLI,codex,--version,OpenAI
+intl,GitHub Copilot CLI,gh,COPILOT,GitHub / Microsoft
+intl,Aider,aider,--version,开源 (Paul Gauthier)
+intl,Goose CLI,goose,--version,Block / Square 开源
+intl,Amp Code,amp,--version,Sourcegraph
+intl,Grok CLI,grok,--version,xAI
+intl,Cursor CLI,cursor,--version,Cursor / Anysphere
+intl,OpenCode,opencode,--version,开源
+
+# ── 国内工具 ────────────────────────────────────────────────────────────────
+cn,Kimi CLI,kimi,--version,月之暗面
+cn,Qwen Code,qwen-code,--version,阿里 通义千问
+cn,Qwen CLI,qwen,--version,阿里 通义千问
+cn,CodeBuddy CLI,codebuddy,--version,腾讯 CodeBuddy
+cn,DeepSeek CLI,deepseek,--version,深度求索 DeepSeek
+cn,Trae CLI,trae,--version,字节跳动
+cn,Baidu Comate,comate,--version,百度文心
+
+# ── 通用/开源 ───────────────────────────────────────────────────────────────
+general,aichat,aichat,--version,通用 AI 聊天 CLI（开源）
+general,ShellGPT,sgpt,--version,OpenAI 驱动 shell 助手（开源）
+general,LLM,llm,--version,Simon Willison 多模型 CLI（开源）
+general,Fabric,fabric,--version,AI 增强框架（开源）
+general,AI Shell,ai,--version,自然语言转 shell 命令（开源）
+general,Warp Terminal,warp,--version,AI 增强终端
+general,Shell Genie,shell-genie,--version,自然语言 shell 命令（开源）
+general,Open Interpreter,interpreter,--version,代码执行 AI 助手（开源）
+general,Ollama,ollama,--version,本地 LLM 运行器（开源）
